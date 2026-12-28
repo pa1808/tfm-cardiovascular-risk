@@ -1,10 +1,24 @@
+# Node
+node_modules/
+dist/
+.vite/
+
+# Python
 .venv/
 __pycache__/
-.ipynb_checkpoints/
+*.pyc
 
-*.pkl
-*.joblib
+# Environment variables
+.env
+.env.local
 
-outputs/models/*.pkl
-
+# IDE
 .vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
